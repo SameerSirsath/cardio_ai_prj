@@ -1,0 +1,11 @@
+{
+  "0": "Normal",
+  "1": "MI",
+  "2": "Abnormal",
+  "3": "MI_History",
+  "4": "PVC",
+  "5": "Atrial_Premature",
+  "6": "LBBB",
+  "7": "RBBB",
+  "8": "Other"
+}

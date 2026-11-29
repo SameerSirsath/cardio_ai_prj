@@ -1,0 +1,19 @@
+# Dependencies for CardioAI Arrhythmia Project
+# Course: Advanced Neural Network Architectures (2307411T)
+
+# Deep Learning Frameworks
+tensorflow-cpu>=2.15.0
+keras>=3.0.0
+# For NVIDIA GPU Training (RTX 3050):
+# Run: pip install torch --index-url https://download.pytorch.org/whl/cu121
+
+# Web Application & Visualization
+streamlit>=1.30.0
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pillow>=10.0.0
+opencv-python>=4.8.0
